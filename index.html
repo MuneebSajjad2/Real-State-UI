@@ -6,6 +6,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
   <link rel="stylesheet" href="styles.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
 </head>
 
 <body>
@@ -312,118 +316,127 @@
 
   <!-- Trending Section -->
   <section class="trending">
+
     <div class="trending-header">
       <h2>Trending Homes You'll Love</h2>
       <p>Discover popular homes with amazing views, modern designs, and prime locations</p>
+    </div>
 
+    <div class="filter-wrapper">
+
+      <!-- RADIO CONTROLS -->
+      <input type="radio" name="filter" id="all" checked>
+      <input type="radio" name="filter" id="apartment">
+      <input type="radio" name="filter" id="villa">
+      <input type="radio" name="filter" id="townhouse">
+
+      <!-- TABS -->
       <div class="tabs">
-        <button class="active">All</button>
-        <button>Apartments</button>
-        <button>Villa</button>
-        <button>Townhouse</button>
-        <button>Dubai</button>
-        <button>Island Home</button>
-        <button>More</button>
+        <label for="all">All</label>
+        <label for="apartment">Apartments</label>
+        <label for="villa">Villa</label>
+        <label for="townhouse">Townhouse</label>
+      </div>
+
+      <!-- CARDS -->
+      <div class="cards-grid">
+
+        <div class="card villa">
+          <div class="img-wrap">
+            <img src="card-image01.png" alt="">
+            <span class="tag">For Sale</span>
+          </div>
+          <div class="card-body">
+            <h4>The Palm View Villa</h4>
+            <p>Palm Jumeirah, Dubai</p>
+            <div class="price">$875,000 · 4 Beds · 3 Baths</div>
+          </div>
+        </div>
+
+        <div class="card townhouse">
+          <div class="img-wrap">
+            <img src="card-image02.png" alt="">
+            <span class="tag">For Rent</span>
+          </div>
+          <div class="card-body">
+            <h4>Downtown Heights Apartment</h4>
+            <p>Downtown, Dubai</p>
+            <div class="price">$54,000 / Year</div>
+          </div>
+        </div>
+
+        <div class="card townhouse">
+          <div class="img-wrap">
+            <img src="card-image03.png" alt="">
+            <span class="tag">For Sale</span>
+          </div>
+          <div class="card-body">
+            <h4>Modern Townhouse</h4>
+            <p>Dubai Hills</p>
+            <div class="price">$620,000 · 3 Beds</div>
+          </div>
+        </div>
+
+        <div class="card townhouse">
+          <div class="img-wrap">
+            <img src="card-image04.png" alt="">
+            <span class="tag">For Rent</span>
+          </div>
+          <div class="card-body">
+            <h4>Luxury City Apartment</h4>
+            <p>Business Bay</p>
+            <div class="price">$48,000 / Year</div>
+          </div>
+        </div>
+        <div class="card apartment">
+          <div class="img-wrap">
+            <img src="card-image04.png" alt="">
+            <span class="tag">For Rent</span>
+          </div>
+          <div class="card-body">
+            <h4>Luxury City Apartment</h4>
+            <p>Business Bay</p>
+            <div class="price">$48,000 / Year</div>
+          </div>
+        </div>
+        <div class="card apartment">
+          <div class="img-wrap">
+            <img src="card-image01.png" alt="">
+            <span class="tag">For Rent</span>
+          </div>
+          <div class="card-body">
+            <h4>Luxury City Apartment</h4>
+            <p>Business Bay</p>
+            <div class="price">$48,000 / Year</div>
+          </div>
+        </div>
+        <div class="card villa">
+          <div class="img-wrap">
+            <img src="card-image02.png" alt="">
+            <span class="tag">For Rent</span>
+          </div>
+          <div class="card-body">
+            <h4>Luxury City Apartment</h4>
+            <p>Business Bay</p>
+            <div class="price">$48,000 / Year</div>
+          </div>
+        </div>
+        <div class="card villa">
+          <div class="img-wrap">
+            <img src="card-image03.png" alt="">
+            <span class="tag">For Rent</span>
+          </div>
+          <div class="card-body">
+            <h4>Luxury City Apartment</h4>
+            <p>Business Bay</p>
+            <div class="price">$48,000 / Year</div>
+          </div>
+        </div>
+
       </div>
     </div>
 
-    <div class="cards-grid">
-      <!-- Card -->
-      <div class="card">
-        <div class="img-wrap">
-          <img src="card-image01.png" alt="">
-          <span class="tag">For Sale</span>
-        </div>
-        <div class="card-body">
-          <h4>The Palm View Villa</h4>
-          <p>Palm Jumeirah, Dubai</p>
-          <div class="price">$875,000 · 4 Beds · 3 Baths</div>
-        </div>
-      </div>
-
-      <!-- Repeat cards -->
-      <div class="card">
-        <div class="img-wrap">
-          <img src="card-image.png" alt="">
-          <span class="tag">For Rent</span>
-        </div>
-        <div class="card-body">
-          <h4>Downtown Heights Apartment</h4>
-          <p>Downtown, Dubai</p>
-          <div class="price">$54,000 / Year</div>
-        </div>
-      </div>
-      <div class="card">
-        <div class="img-wrap">
-          <img src="card-image02.png" alt="">
-          <span class="tag">For Rent</span>
-        </div>
-        <div class="card-body">
-          <h4>Downtown Heights Apartment</h4>
-          <p>Downtown, Dubai</p>
-          <div class="price">$54,000 / Year</div>
-        </div>
-      </div>
-      <div class="card">
-        <div class="img-wrap">
-          <img src="card-image03.png" alt="">
-          <span class="tag">For Rent</span>
-        </div>
-        <div class="card-body">
-          <h4>Downtown Heights Apartment</h4>
-          <p>Downtown, Dubai</p>
-          <div class="price">$54,000 / Year</div>
-        </div>
-      </div>
-      <div class="card">
-        <div class="img-wrap">
-          <img src="card-image04.png" alt="">
-          <span class="tag">For Rent</span>
-        </div>
-        <div class="card-body">
-          <h4>Downtown Heights Apartment</h4>
-          <p>Downtown, Dubai</p>
-          <div class="price">$54,000 / Year</div>
-        </div>
-      </div>
-      <div class="card">
-        <div class="img-wrap">
-          <img src="card-image.png" alt="">
-          <span class="tag">For Rent</span>
-        </div>
-        <div class="card-body">
-          <h4>Downtown Heights Apartment</h4>
-          <p>Downtown, Dubai</p>
-          <div class="price">$54,000 / Year</div>
-        </div>
-      </div>
-      <div class="card">
-        <div class="img-wrap">
-          <img src="card-image01.png" alt="">
-          <span class="tag">For Rent</span>
-        </div>
-        <div class="card-body">
-          <h4>Downtown Heights Apartment</h4>
-          <p>Downtown, Dubai</p>
-          <div class="price">$54,000 / Year</div>
-        </div>
-      </div>
-      <div class="card">
-        <div class="img-wrap">
-          <img src="card-image04.png" alt="">
-          <span class="tag">For Rent</span>
-        </div>
-        <div class="card-body">
-          <h4>Downtown Heights Apartment</h4>
-          <p>Downtown, Dubai</p>
-          <div class="price">$54,000 / Year</div>
-        </div>
-      </div>
-
-      <!-- Add more cards as needed -->
-    </div>
   </section>
-
 
   <!-- Pradhan Section -->
   <section class="why-pradhan-section">
